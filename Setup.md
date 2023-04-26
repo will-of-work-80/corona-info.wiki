@@ -17,5 +17,12 @@
 
 　　Run `echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc`
 
+4. git インストール
+
+　　Run `brew install git`
+
+　　Run `git version`
+
+
 ## Windows
 
