@@ -1,6 +1,9 @@
 # 環境設定
 
 ## Mac
+
+bashではなくzshを利用する前提で作成しています。
+
 1. homebrew インストール
 
 　　Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
