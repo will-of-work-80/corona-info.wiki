@@ -1,9 +1,4 @@
-# Development Guide
-
-## Scope
-- 開発手順
-
-## Coding style guide
+# Coding style guide
 
 * Lintルールとformatterを利用
   * ツールに設定できるものはこちらで対応
@@ -11,7 +6,7 @@
   * ツールで対応ができない、例外事項などは以下のコーティングスタイルを参考
 
 
-### コーティングスタイル
+## コーティングスタイル
 
 - [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html)
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
