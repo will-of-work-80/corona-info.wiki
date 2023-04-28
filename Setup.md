@@ -26,6 +26,9 @@ bashではなくzshを利用する前提で作成しています。
 
 　　Run `git version`
 
+　　Run `git config --global user.name "※ご自身のユーザー名"`
+
+　　Run `git config --global user.email "※ご自身のメール"`
 
 ## Windows
 
