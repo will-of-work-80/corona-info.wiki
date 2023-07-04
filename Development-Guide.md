@@ -63,7 +63,6 @@
     - 一度学習すれば、どこでも使える（Learn Once, Write Anywhere）
       - Web開発には`React.js`、スマホアプリ開発には`React Native`、AR/VR開発には`React 360`などといったように分野別に分かれているが、記述方法がほとんど同じであるという点が魅力
 
-
 - Strict mode
   - javascriptのコードをより厳しくエラーチェックすることができる仕組み
   - 参考URL : https://cyzennt.co.jp/blog/2021/04/01/javascript%EF%BC%9Astrict%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A8%E3%81%AF/
@@ -74,4 +73,13 @@ const nextConfig = {
   reactStrictMode: true,
 }
 ```
+
+- SEO
+  - Search Engine Optimizationの略で「検索エンジン最適化」を意味
+  - `SEO対策`とも呼ばれ、具体的にはGoogleなどの検索エンジンのオーガニック検索結果（自然検索結果）で、特定のWebサイトをインデックスさせたり上位表示させるためにそのWebサイトを改善すること
+  - このSEOを適切に行えば、検索流入の増加が期待できる。
+
+
+
+
 
