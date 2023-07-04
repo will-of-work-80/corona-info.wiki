@@ -52,6 +52,18 @@
 
       JavaScriptで作られたファイルを呼び出して使うことも可能
 
+- React
+  - Facebook社が開発したWebサイト上のUIパーツを構築するためのJavaScriptライブラリ
+  - フレームワークでなく、あくまでもUIを構築するだけのライブラリ
+  - Reactでデータを更新すると、HTMLの内容も自動で更新されるため、jQueryとは異なり、データの更新とHTMLの書き換えを両方行う手間がかからない。
+  - 公式URL : https://ja.legacy.reactjs.org/
+  - Reactの特徴
+    - 宣言的なView、JSX記法を使ってUIを宣言するため、わかりやすいソースコードになり、結果的にバグの発生を防ぎやすくなる。
+    - コンポーネント指向でそれぞれのUIの状態を個別で管理できる。
+    - 一度学習すれば、どこでも使える（Learn Once, Write Anywhere）
+      - Web開発には`React.js`、スマホアプリ開発には`React Native`、AR/VR開発には`React 360`などといったように分野別に分かれているが、記述方法がほとんど同じであるという点が魅力
+
+
 - Strict mode
   - javascriptのコードをより厳しくエラーチェックすることができる仕組み
   - 参考URL : https://cyzennt.co.jp/blog/2021/04/01/javascript%EF%BC%9Astrict%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A8%E3%81%AF/
