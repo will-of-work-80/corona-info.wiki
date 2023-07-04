@@ -52,7 +52,7 @@
 
       JavaScriptで作られたファイルを呼び出して使うことも可能
 
-- Strict　mode
+- Strict mode
   - javascriptのコードをより厳しくエラーチェックすることができる仕組み
   - 参考URL : https://cyzennt.co.jp/blog/2021/04/01/javascript%EF%BC%9Astrict%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A8%E3%81%AF/
   - スクリプトでは`"use strict";`を指定して有効化するが、Next.jsでは`next.config.js`で以下のオプションを指定して有効化する。
